@@ -25,15 +25,6 @@ Submit your resume (PDF), a short self-description, and the job description. The
 | **Interview questions** | Technical and behavioral questions, each with the interviewer's intent and a model answer. |
 | **ATS resume** | A single-page A4 PDF resume, ready to preview and download. |
 
-## The 30-Day Roadmap
-
-| Days | Focus |
-| :-- | :-- |
-| 1 to 7 | Core foundations and high-severity gaps |
-| 8 to 15 | Medium-severity gaps and hands-on practice |
-| 16 to 22 | Advanced architecture, system design, and mini-projects |
-| 23 to 28 | Testing, low-severity gaps, and behavioral (STAR) preparation |
-| 29 to 30 | Full mock interview and portfolio polish |
 
 ## How It Works
 
